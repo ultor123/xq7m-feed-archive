@@ -14640,3 +14640,73 @@ He was Irish, so this one counts double.
 A secondary insight: Kelly assumes you are playing repeatedly. It's a long-run growth strategy. One deal that goes wrong doesn't ruin you if you sized correctly. Twenty Kelly-negative deals will. The criterion is designed for a world where you keep playing — which, in sales, you do.
 
 **Today's exercise:** Take your three most time-intensive active pipeline deals. For each: estimate probability of closing (honest, not hopeful), the value if you close, and the real cost in hours and resources to pursue it. Calculate the Kelly fraction for each. The deal that feels "promising" but has a low Kelly fraction is the one to de-prioritize or cut. The one with a high Kelly fraction is probably getting less resource than it deserves. Rebalance accordingly.
+---
+
+Let me check the repo structure before writing today's episode.
+
+## 2026-11-30
+
+### 1. The Funny One
+> "The internet became a cream that you rub on investors to get them excited." — John Doerr (via Marc Andreessen)
+
+Deploy this any time someone pitches you on making something "AI-powered" for no discernible reason other than what it'll do to the fundraising deck.
+
+### 2. Business Insight
+**Charlie Songhurst (via Stripe):** "FinTech has generally not produced great companies or giant companies, because it's been country-by-country demarcated."
+
+This is the hidden tax on every company that tries to be "the payments layer" or "the banking infrastructure" for a region. You build once. You comply seven times. Each border is a full re-licensing cycle, a new regulatory relationship, a new stack of local partnerships. The unit economics of your first country look great. The unit economics of your fifth country look like a construction site. Stripe won because they started in the US — one market, enormous — and built the abstraction layer before they ever crossed a border. By the time they did expand, they had the revenue to absorb the compliance cost.
+
+The Kiln application: GTM infrastructure has similar fragmentation risk. A sequence that converts in Dublin doesn't convert in Dallas. A sales motion that works with US mid-market breaks in EMEA mid-market because the buying committee is different, procurement is different, the whole deal physics is different. Build the core playbook first. Prove it in one market until it's humming. Then template it out — not the other way around.
+
+### 3. Deep Line
+> "The world is way more malleable than you think. And if you just pursue something with a lot of maximum effort, drive, and energy, the world will recalibrate around you easier than you think." — Marc Andreessen
+
+Most people treat the existing state of things as a physical law. It isn't. It's just whoever showed up with enough force and planted a flag.
+
+### 4. Thought Principle: Both
+Marc Andreessen lays out the two build religions: Apple — polish, polish, polish, don't ship until it's as close to perfect as you can make it. And the hacker mentality — ship early and often, iterate in public, the market is the feedback loop. Both have produced world-class companies. His read: do both. Not sequentially. At the same time. High iteration speed on the internal cycle, real quality gates before it touches a customer.
+
+For The Kiln that's: move fast in discovery, build fast in draft, hold the line before delivery. The client never sees the ugly draft. They see the polished iteration. Ship five terrible versions to yourself before you ship one good version to them.
+
+### 5. New Words & Terms
+**Vuja de** — the opposite of déjà vu: you walk into a familiar situation and see it as if for the first time. Fresh eyes on old ground. The person who practices vuja de in a category is the one who spots the thing everyone else has stopped noticing. Usage: "We need to run a vuja de on our onboarding sequence — we've been looking at it too long."
+
+**God models** — the hypothetical few frontier AI models sitting at staggering scale that are simply better at everything. Not better at some tasks — better at everything. The tier of model that changes the question from "which tool do I use for this task?" to "why would I use anything else?" Useful shorthand when evaluating AI vendors: is this a god model or a task model? The cost-benefit math is completely different.
+
+**The alchemy of sand into thought** — Andreessen's description of AI: take sand (silicon), run electricity through it in the right pattern, and it thinks. The philosopher's stone that people used to burn heretics over is now in everyone's pocket. Good for grounding runaway AI hype in a room: "We're doing the alchemy of sand into thought here — let's not pretend this is incremental."
+
+### 6. Contrarian Take
+> "Monopolists lie to protect themselves. Non-monopolists lie to themselves." — Peter Thiel, *Zero to One*
+
+The monopolist says "we're in a very competitive market" to dodge antitrust attention — Google says "we're just one search engine among many." Fine. Strategic lie. Makes sense. But the non-monopolist does something worse: they say "our TAM is massive" and "there's no one doing what we do" and they *actually believe it*. The uncomfortable Kiln application: when you're scoping a client's GTM problem, the client has almost always already told themselves a story about why they're different. Your job in discovery isn't to validate the story. It's to find the actual market shape underneath it.
+
+### 7. Analogy
+Gaetano Mosca, writing about James Sorel's theory of arbitration, uses the image of the pork butcher. You walk into the shop. The ham is marked at a price. You offer less. There's back-and-forth. Eventually, arbitration. But the outcome was always going to track the power differential between you and the butcher — not some neutral principle applied from outside. The ritual of negotiation exists to make the powerful outcome look like a fair process.
+
+For The Kiln: a lot of "discovery calls" and "scope alignment workshops" with large enterprise clients are pork butcher shops. The budget number is already decided. The decision is already half-made. The process you're being walked through is designed to produce a predetermined output. This isn't cynicism — it's pattern recognition. The question isn't "how do I win the arbitration?" It's "do I understand what outcome this shop is set up to produce, and is that an outcome worth my time?"
+
+### 8. Story
+Around 1991, Jim Clark was running SGI — Silicon Graphics, the company that made the high-end 3D workstations that became the gold standard of Hollywood. The machines cost $50,000 each. Clark told his CEO he believed two things were coming: one, that $50,000 machine would collapse to a chip, then a card, then a PC accessory, then $300. Two, all these standalone computers would eventually get networked together.
+
+His CEO — a professional-manager type, brought in to run the grown-up company — heard this and filed it under "interesting speculation." Did nothing with it. Clark was right on both counts: the collapse of graphics hardware became Nvidia, the networking prediction became the internet. Clark eventually left SGI, co-founded Netscape, and rode the wave his old company missed.
+
+The lesson isn't "visionaries are ignored" — that's too tidy. It's about what happens when a founder's mental model and a manager's mental model occupy the same building. The manager is optimising the existing machine. The founder is watching the machine become irrelevant. They're using the same words to mean completely different things. For The Kiln: when you hear a client say "we're not ready for that yet," ask what that decision is actually protecting. It's usually not about readiness. It's about who's driving.
+
+### 9. Rule of Thumb
+**Try love first. Then money. Don't even try force.**
+
+Andreessen's sequence for getting people to do things: persuade, then incentivise, then coerce — and treat the third as basically off the menu. The business version: if your GTM motion only works because you've trapped someone in a contract, you haven't won a customer, you've started a timer. When a prospect isn't moving, ask whether you've actually tried love — meaning, have you made the case so well that they genuinely *want* what you're selling? If not, don't jump to discounting or pressure. Go back and make the case better.
+
+### 10. Stoic Closer
+> "You have power over your mind — not outside events. Realize this, and you will find strength." — Marcus Aurelius
+
+The pipeline is not inside your control. Your preparation, your process, your thinking are.
+
+### 11. Daily Math: Expected Value
+**The concept:** Expected Value (EV) is the probability-weighted average of all possible outcomes. The formula: EV = Σ (probability of outcome × value of outcome). If a deal has a 30% chance of closing at €100k and a 70% chance of closing at €0, the EV is €30k. Not €100k — the fantasy number. Not €0 — the pessimist's read. €30k. That is the number you should be making decisions off, not the upside scenario you've convinced yourself is likely.
+
+**Business example at The Kiln:** Say you're weighing two pipeline opportunities. Deal A: 70% close probability, worth €30k. Deal B: 20% close probability, worth €120k. EV(A) = 0.7 × €30,000 = €21,000. EV(B) = 0.2 × €120,000 = €24,000. Deal B has slightly higher expected value — barely. But if Deal B takes three times the resource to pursue, the EV per unit of effort inverts completely. Most founders would chase Deal B because the number is bigger. The EV lens makes you honest about what that big number actually represents: a likely zero.
+
+**Key insight:** The trap with expected value is miscalibrated probabilities. A 70% that's actually a 30% destroys your model — the formula is only as good as the honesty you bring to p. The most dangerous number in any pipeline is the close probability you assigned on a good day, in a good mood, after a good call. Estimate cold: before the call, not after the warm handshake.
+
+**Today's exercise:** Take your three highest-value open deals and write down — before looking at any notes — your honest close probability for each. Then multiply. The EV of your pipeline is not the sum of the deal values. It's the sum of those products. The gap between what you think your pipeline is worth and what it's actually worth is the number your business is quietly gambling on. Know it.

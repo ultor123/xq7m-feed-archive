@@ -14942,3 +14942,73 @@ The price is real and temporary; the net is what you're actually building toward
 **Key insight:** Most agency owners manage to their average and are perpetually surprised by variance. If you know your standard deviation, you're not surprised — you've priced in the spread. You can hold appropriate cash reserves, pipeline accordingly, and stop treating a bad month as a strategic signal when it's actually just noise.
 
 **Today's exercise:** Take your last 12 months of revenue. Calculate the monthly average. For each month, calculate the deviation from that average. Square each deviation. Average those squares. Take the square root. That number is your monthly revenue standard deviation. If it's more than 30% of your average monthly revenue, your business is more volatile than it looks on a good month. If it's under 15%, you have genuine consistency — figure out exactly what's producing it and protect it like it's load-bearing, because it is.
+---
+
+Let me check the repo structure to find where DLE files are stored before writing.
+
+## 2026-12-05
+
+### 1. The Funny One
+> "The three stages of a startup: 1) This is going to change everything. 2) Oh God, what have we done. 3) I can't believe that worked."
+
+Deploy at the opening of any pitch to a founder-audience — gets the room before the first slide, signals you've been through it, and makes everything that follows sound like earned experience rather than theory.
+
+### 2. Business Insight
+**Amazon Letters to Shareholders:** Free cash flow per share is the north star — not earnings, definitely not EBITDA. EBITDA is the financial equivalent of saying "I ran 5km" while standing on a moving walkway. It flatters by omitting capex — the actual cost of staying in the game. A company can grow earnings while destroying shareholder value and the accountants will call it a good year on the way down.
+
+Kiln application: for an agency, the equivalent is cash in the bank at month-end, not invoices sent. You can invoice €40k in December and collect €0 of it. That is not a good December, whatever the P&L says. The P&L is EBITDA's cousin — structurally optimistic. Watch the bank balance.
+
+### 3. Deep Line
+> "Very little is needed to make a happy life; it is all within yourself, in your way of thinking." — Marcus Aurelius
+
+This is not a poster for minimalism. It's a warning that you are the constraint — not the runway, not the clients, not the market in Q4. Everything you're waiting for permission from is in your own head. That's annoying and liberating in equal measure.
+
+### 4. Thought Principle: Level 5 Leadership
+Jim Collins' Level 5 leaders are a paradox: personally humble, professionally ferocious. They want to win badly — just not for themselves. Credit goes out the window; blame comes in the door. Collins calls it looking out the window for credit, looking in the mirror for blame. Most people do the exact reverse and call it modesty.
+
+Kiln application: when a client campaign crushes it, the system did that, the team did that. When it underperforms, own it personally and diagnose it specifically. That inversion compounds trust faster than any case study.
+
+### 5. New Words & Terms
+**Industrial servitude** — Marc Andreessen's joke term for Ben Horowitz's post-acquisition stint running a division of HP. The founder is still technically employed but now has a boss, a budget committee, and quarterly procurement reviews. Use it whenever a founder-operator ends up inside a larger machine they no longer control.
+
+**The 10 blue links** — the classic Google search results page: ten clickable website links that turn purple once visited. The phrase is nostalgic now because AI overviews have eaten the top of the SERP. When someone says "the 10 blue links are dying" they mean the entire distribution model that funded the open web for 25 years is mid-collapse.
+
+**Bonapartism** — a form of rule where the leader claims to personally embody the people's will, making democratic objection logically impossible. If you are the people, opposing you is opposing the people. Use it to describe any founder-CEO who has fused their identity with the company mission so thoroughly that internal dissent becomes heresy.
+
+### 6. Contrarian Take
+> "Because you are out of the crowd, you are less likely to have heard herd thinking... there's some selection bias of the type of parents who would choose to homeschool might also raise you differently to think differently." — Shaan Puri
+
+The same logic explains why the best GTM thinking rarely comes from people who went straight through the brand-name MBA → consulting → VP Sales track. They learned the consensus. Learning by doing the actual thing — badly, then less badly — is a different curriculum.
+
+### 7. Analogy
+From Adam Grant's *Originals*: researchers had people tap out the rhythm of a well-known song with their fingers. Tappers predicted listeners would identify the song 50% of the time. Actual rate: 2.5%. The tappers could hear the song in their heads while tapping. The listeners just heard clicks.
+
+That gap — between the song in your head and the Morse code the other person hears — is exactly what happens in a Kiln pitch when you open with "GTM infrastructure." You've got the whole symphony playing. The prospect has clicks. Lead with the problem they already feel — the revenue target that's moved three quarters in a row, the SDR team producing noise instead of pipeline — and let them hear the song before you name it.
+
+### 8. Story
+In 1862, Otto von Bismarck stood up in the Prussian parliament and delivered a passionate speech praising Austria and arguing against any conflict between the two nations. He meant none of it. Austria was his primary obstacle to German unification and he fully intended to destroy them militarily. But the speech was convincing enough that the Prussian king made him cabinet minister on the strength of his apparent moderation.
+
+He then launched the Austro-Prussian War. It lasted seven weeks. Austria lost. Germany unified under Prussian leadership. Bismarck went from opposition backbencher to architect of modern Germany, using manufactured consensus as the ladder.
+
+The lesson isn't to be a 19th-century Prussian warmonger. It's that broadcasting your real objective invites resistance, while publicly espousing the status quo buys you the room, the title, and the resources to eventually dismantle it.
+
+### 9. Rule of Thumb
+**Junior first** — Bezos' rule: the most junior person speaks first so their opinion arrives uncontaminated by whatever the senior person in the room already thinks. Run it this way and you get actual thinking. Run it the other way and you get real-time consensus theater — everyone says a slightly modified version of the first important person's view and calls it a discussion.
+
+Apply it at The Kiln for any decision where you want honest signal: strategy calls, pricing reviews, hiring decisions. The founder's opinion should come last, not first.
+
+### 10. Stoic Closer
+> "The future belongs to the fast, the focused, and the ones who did the boring work when nobody was watching." — Frameworks & Analogies
+
+The boring work is the whole thing dressed up in a trench coat.
+
+### 11. Daily Math: Normal Distribution
+**The concept:** Yesterday you calculated your standard deviation. Today you use it. The normal distribution — the bell curve — describes how values cluster around a mean when randomness comes from many small, independent causes. Its party trick is the empirical rule: 68% of observations fall within 1 standard deviation of the mean. 95% within 2. 99.7% within 3. That's it. That's the whole thing.
+
+The normal distribution is the universe's default setting for things that average out: height, test scores, daily temperature variation. When you add up many small random effects, you get a bell curve.
+
+**Business example at The Kiln:** Say average time-to-close on a new client is 28 days, with a standard deviation of 7 days. A normal distribution says 95% of deals close between 14 and 42 days. So if a deal hits day 45 and hasn't closed, that's a statistical outlier — not a signal to try harder, a signal to triage. Either it's a genuinely unusual deal, or your data isn't normally distributed and your model is wrong. Both are worth knowing.
+
+**Key insight:** Most agency business data is NOT normally distributed. Deal sizes, client LTV, campaign performance — these tend to be power-law distributed: a small number of events dominate the total. The bell curve assumes no fat tails. Real business often has fat tails. Knowing what a normal distribution looks like helps you notice when you're NOT looking at one — which is usually the more important discovery.
+
+**Today's exercise:** Take your monthly revenue figures from the last 12 months. Using the average and standard deviation you calculated yesterday — count how many months fell within 1 SD of your average. In a normal distribution, that should be roughly 8 out of 12 months (68%). If far fewer months are in that band, your revenue has fat tails — a few outlier months are distorting your average. If far more than 8 are in that band, your revenue is more compressed than a normal distribution predicts, which is actually a sign of consistency worth understanding and protecting. Either way, you've learned something the average alone would never have told you.

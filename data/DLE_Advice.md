@@ -15444,3 +15444,73 @@ The useful move is then working backwards: if you need twelve active clients in 
 **Key insight:** Most pipeline reviews are snapshots. A Markov model turns a snapshot into a projection. It's particularly unforgiving about churn: 5% monthly churn sounds manageable. Run it through the chain and you see you lose 46% of your base every year. The maths is blunt in a way that gut feel is not. And it shows you exactly which transition probability is the problem — close rate, conversion rate, retention rate — rather than leaving you to argue about vibes in a Monday meeting.
 
 **Today's exercise:** Sketch your five pipeline stages on a page. For each transition — Lead to Prospect, Prospect to Proposal, Proposal to Active, Active to Churned — estimate the monthly probability from the last six months. Write the numbers down. Then take your current pipeline and walk it forward manually: month one, month two, month three. What does your active client count look like in month six if nothing changes? If that number doesn't meet your target, you now know exactly which transition rate to fix — and that's the only conversation worth having about pipeline.
+---
+
+## 2026-12-13
+
+### 1. The Funny One
+> "for 10 years after Steve Jobs, we had people doing mimetic bad version, wearing turtlenecks... The people were being, not Steve." — Charlie Songhurst (Stripe)
+
+Deploy whenever someone confuses the costume for the character. Wearing a turtleneck doesn't make you a visionary — it just makes you cold at a standing desk.
+
+### 2. Business Insight
+**Marc Andreessen (Stripe/Songhurst):** Small companies adopt AI faster, and that speed compounds — younger companies will beat older ones not because they're smarter but because they're not fighting their own legacy stack.
+
+For The Kiln: this isn't a warning, it's a weapon. Every incumbent you're pitching against has three people whose unofficial job title is "make sure nothing changes." You have none. That's not a gap in experience — that's a structural advantage. Build the AI-native GTM stack they can't build, because building it would require them to fire half a floor.
+
+### 3. Deep Line
+> "Individuals search for truth, groups search for consensus." — Naval (2019-06-21)
+
+Every time a committee makes a GTM decision, it optimises for comfort, not accuracy. If you want to know what's actually true about a client's pipeline, don't ask the team meeting — find the one person who's allowed to be honest and talk to them alone.
+
+### 4. Thought Principle: Two-Way Door Decisions
+Amazon's most useful internal framework: Type 1 decisions are irreversible — wrong door, you're stuck, so deliberate hard. Type 2 decisions are reversible — go through, look around, come back if it's wrong. The error isn't making a bad Type 2 call. It's applying a Type 1 process to a Type 2 decision — which is basically every agency agonising over which outreach template to test next.
+
+For The Kiln: pricing structure is Type 1. Which CRM to trial in a pilot? Type 2. Ship it in a day, not a quarter.
+
+### 5. New Words & Terms
+**Strategic incompetence** — deliberately screwing up a task the first time so you're never assigned it again, conserving your best energy for work that actually matters. Usage: "He strategically incompetenced his way out of formatting the onboarding deck, and honestly I respect the move."
+
+**Zone of shocking competence** — how a new SpaceX hire described the company: everyone around them was ultra-competent, to the point it felt surreal. Usage: if you're not occasionally surprised by how good the people around you are, you're in the wrong room.
+
+**The Google one box** — where instead of ten blue links Google gives you the direct answer (Lincoln's birthday, the weather, the currency rate). Usage: the whole reason AI search is eating click traffic is the one box problem — if the answer lives in the query, the click never happens.
+
+### 6. Contrarian Take
+> "When the data and the anecdotes disagree, the anecdotes are usually right." — Jeff Bezos (Lex Fridman)
+
+Data is what already happened. Anecdotes are what's happening right now, before it shows up in a spreadsheet. When a client says "this feels off" and the numbers say otherwise, the client is probably detecting something early — if three prospects in a row hesitate at the same point in your pitch, that's not noise, it's a signal the data won't catch for another six months.
+
+### 7. Analogy
+"You're Captain Ahab, and the big company is Moby Dick." — pmarca
+
+The startup founder who fixates on beating the giant — matching their features, undercutting their pricing, waiting for them to stumble — is Ahab. And Ahab dies. Moby Dick doesn't care. The whale just swims.
+
+For The Kiln: you don't beat HubSpot by competing with HubSpot. You build on top of it, around it, or in the gaps it's too slow to fill. Stop staring at the whale. Find the water it can't reach.
+
+### 8. Story
+Jeff Bezos spent a summer fixing a broken D6 bulldozer with his grandfather — the machine had cost $5,000 and wouldn't run. They couldn't take it to a mechanic, so they mail-ordered heavy transmission gears, figured out the fault themselves, then hit the next problem: the new parts were too heavy to lift. So they built a crane. Out of whatever was lying around on the ranch. And then they fixed the bulldozer.
+
+The lesson isn't "be resourceful." It's that the constraint you're currently complaining about is not the actual constraint — it's just the first one. The real skill is staying calm when you remove one blocker and immediately find another underneath. Bezos built Amazon famous for exactly this — not solving problems elegantly, but outlasting them.
+
+For The Kiln: when a client says the sales problem is messaging, it's usually actually process. When they fix process, the problem is usually data. Don't oversell the first fix. Expect the crane moment.
+
+### 9. Rule of Thumb
+**Don't sell a commodity, create a brand.** — Shaan Puri
+
+Commodities compete on price, which is a race you lose the moment someone hungrier shows up. A brand competes on identity — buyers pay a premium to stay consistent with who they think they are. "GTM agency" is a commodity. "The infrastructure layer for ambitious B2B companies scaling past €50k MRR" is not. Same work, completely different conversation.
+
+### 10. Stoic Closer
+> Marcus Aurelius ran the Roman Empire through plague, wars, and betrayal. His journal never mentions strategy — it's entirely about managing his own mind.
+
+You can't control the empire. You can control the man running it.
+
+### 11. Daily Math: Kelly Criterion
+**The concept:** The Kelly Criterion is a formula for how much of your capital to put on any given opportunity based on your edge. Bet the fraction equal to your edge divided by the odds. If you have a 60% chance of winning and the payout is 1:1, Kelly says bet 20% — not 60%, not everything. The formula: *f\* = (bp − q) / b*, where b is the net odds, p is probability of winning, q is probability of losing.
+
+The genius is what it protects against on both ends. Bet too little and you leave compounding on the table. Bet too much — even on a genuinely positive expected-value opportunity — and variance kills you before the edge pays out. Kelly is the exact threshold where long-run growth is maximised. Most people run half-Kelly in practice: sacrifice some expected return in exchange for not blowing up. Usually the right trade.
+
+**Business example at The Kiln:** You're deciding how much time and resource to put into a new service line — AI-native outbound sequencing. You think there's a 65% chance it becomes material revenue in twelve months, based on what clients are actively asking for. If it works, you add €15k MRR. If not, you're back where you started. Edge is 65 − 35 = 30%. The odds on upside are strongly positive. Full Kelly says go heavy. Half-Kelly says commit meaningfully but don't burn the entire quarter on it. The point isn't the exact number — it's asking: *what is my actual probability here, and am I sizing proportionally to my real edge?* Most agencies either overthink every decision or scatter across fifteen things with no edge. Kelly forces you to pick.
+
+**Key insight:** Kelly is unforgiving about overconfidence. If you think you have a 70% edge but you actually have 50%, Kelly has you betting heavily on a coin flip — and over enough iterations, that destroys you. The formula rewards calibration, not enthusiasm. It also proves mathematically that position sizing matters at least as much as pick quality. You can have mostly right ideas and still go broke by sizing them wrong. In agency terms: banking the entire business on one huge client is bad Kelly even if the client is great.
+
+**Today's exercise:** Name one decision currently on your plate — a hire, a service line, a channel, a pricing experiment. Write down three things: (1) your honest probability it works, (2) the upside if it does, (3) the downside if it doesn't. Apply *edge ÷ odds*. If your gut allocation and the Kelly number are miles apart, that gap is worth examining — it usually means you're either more confident than the evidence warrants, or you're under-betting something genuinely good.

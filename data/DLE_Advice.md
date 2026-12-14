@@ -15514,3 +15514,75 @@ The genius is what it protects against on both ends. Bet too little and you leav
 **Key insight:** Kelly is unforgiving about overconfidence. If you think you have a 70% edge but you actually have 50%, Kelly has you betting heavily on a coin flip — and over enough iterations, that destroys you. The formula rewards calibration, not enthusiasm. It also proves mathematically that position sizing matters at least as much as pick quality. You can have mostly right ideas and still go broke by sizing them wrong. In agency terms: banking the entire business on one huge client is bad Kelly even if the client is great.
 
 **Today's exercise:** Name one decision currently on your plate — a hire, a service line, a channel, a pricing experiment. Write down three things: (1) your honest probability it works, (2) the upside if it does, (3) the downside if it doesn't. Apply *edge ÷ odds*. If your gut allocation and the Kelly number are miles apart, that gap is worth examining — it usually means you're either more confident than the evidence warrants, or you're under-betting something genuinely good.
+---
+
+Let me check recent DLE episodes to confirm math continuity before writing.
+
+## 2026-12-14
+
+### 1. The Funny One
+> "we would reject them to only raise our profile as being cruel." — Shaan Puri
+
+Deploy this when you're early enough that saying no is worth more than the money. The rejection is the marketing.
+
+### 2. Business Insight
+**Bezos (Lex Fridman):** "The only interesting problem is dramatically reducing the cost of access to orbit... if you can do that, you open up a bunch of new endeavors that lots of startup companies, everybody else can do."
+
+Bezos isn't talking about space. He's describing infrastructure logic: compress the cost of access to something hard and you unlock ten thousand businesses that couldn't exist before. AWS did it for computing. Stripe did it for payments.
+
+For The Kiln: same play. If you reduce the cost of access to a working go-to-market system — what used to require a VP of Sales, a RevOps hire, and eighteen months of pain — a 10-person B2B company can have it on day one. That's the unlock. Build the launch pad, not just one rocket.
+
+### 3. Deep Line
+> "I'm more of a believer in the Warren Buffett philosophy, which is you give your kids enough to do anything, but not enough to do nothing." — Shaan Puri
+
+Constraint is the engine. Total optionality is actually total paralysis dressed up in nice clothes.
+
+### 4. Thought Principle: Defensive Default
+When everyone is hand-wringing about a risk, Andreessen's move is to stop catastrophising and ask what the defensive infrastructure looks like. Broad-spectrum vaccines over pandemic panic. Permanent Project Warp Speed over waiting for a villain. The effort goes into the system that makes you resilient regardless of what the threat turns out to be.
+
+For The Kiln: when a client is freaking out about a competitor or a market shift, the useful move is never the scary conversation. It's: "what's the system that makes you resilient no matter how this plays out?" Sell the fortress, not the feeling.
+
+### 5. New Words & Terms
+**Line-extension trap** — diluting the one idea a brand owns by stretching its name across too many products. Colgate food was a real thing; it failed. Your brand name is a container — it holds exactly one strong idea before it cracks. Don't launch "The Kiln Content" and "The Kiln Events" and "The Kiln Training." One lane. Dominate it.
+
+**World-class figure-it-outer** — Shaan's job title for the person whose actual skill is solving whatever problem is currently in front of them, regardless of category. Not "generalist" (sounds like mediocre at everything). Figure-it-outer sounds like a superpower. Use it in recruiting copy when you're hiring for adaptability, not credentials.
+
+**Click, whirr** — Cialdini's term for the automatic behaviour sequence a single trigger feature fires in humans. A turkey hears "cheep-cheep" and goes full maternal mode on a stuffed polecat — one stimulus, the whole routine fires. In GTM: find the one phrase or pain point that is your buyer's "cheep-cheep" and build your entire sequence around triggering it cleanly.
+
+### 6. Contrarian Take
+> "The single greatest risk of AI is that China wins global AI dominance and we the United States and the West do not." — Marc Andreessen (Lex Fridman)
+
+Everyone else is writing think-pieces about robot feelings and job displacement. Andreessen's saying the geopolitical question makes all the other questions irrelevant. The clients who understand this are building moats around proprietary data and workflows now — the ones who don't are still debating whether to use ChatGPT.
+
+### 7. Analogy
+Bezos on Tetris: "you close your eyes to go to sleep and you see all the little blocks moving... you have rewired your brain to play Tetris."
+
+That's not habit. That's what full immersion actually looks like — the game is still running when you've left the console. The brain doesn't distinguish between practice and obsession; it just adapts to whatever you repeat.
+
+For The Kiln: this is what you want clients to have about their market. Not "we know our ICP" — that's trivia night knowledge. You want them dreaming in customer problems. The Kiln's job is to build the system so the signal keeps coming even when they're not at their desks — automated listening, structured feedback loops, weekly rhythm. You're building the Tetris machine, not teaching them to play.
+
+### 8. Story
+Shaan at the pool: there's a woman working every angle — staging the drink, moving to the next spot, instructing her companion exactly how the picture needs to look. He watches the whole performance. Laughs at her. Judges her. And then mid-judgement the thought lands: "I guess it's not so different what I do."
+
+He hosts a podcast and obsesses over numbers and packaging and how smart he sounds. She stages drinks. The only real difference is that one of them had the humility to notice.
+
+The lesson for The Kiln: if you catch yourself rolling your eyes at how someone is marketing themselves, check whether you're actually annoyed at them or annoyed that they're doing what you should be doing. Mocking the influencer is usually just envy in a trench coat.
+
+### 9. Rule of Thumb
+**Don't decide in superheated passion — have the full conversation in a longer, more dispassionate way.** — Marc Andreessen
+
+When something has just made you angry or excited, your brain is running a completely different operating system. Practically: if a client conversation ends with you wanting to fire them or massively discount — sleep on it. If a partnership looks like a no-brainer at 11pm, it should still look like one at 10am.
+
+### 10. Stoic Closer
+> "I have never worked harder in my life... and I'm mostly enjoying it. But there are also some very painful days." — Jeff Bezos (Lex Fridman)
+
+Mostly enjoying it is enough. It's not supposed to be all enjoying it.
+
+### 11. Daily Math: Expected Value
+**Concept:** Expected value (EV) is the probability-weighted average of all possible outcomes. Multiply each outcome by its probability and add them up. 70% chance of making €10k, 30% chance of making nothing — EV is €7k. Simple arithmetic. Almost nobody uses it.
+
+**Business example at The Kiln:** Two proposals on the table. Proposal A: €15k project, 90% chance it closes — EV €13,500. Proposal B: €40k project, 25% chance it closes — EV €10,000. Proposal A wins, even though B is the bigger number. Most salespeople chase B because the prize sounds better. EV says: don't mistake a big prize for a good bet.
+
+**Key insight:** EV is a long-run tool. Any single outcome can be a fluke — a bad EV decision occasionally wins, a good one occasionally loses, and undisciplined people swap strategy based on which happened last. The goal is to be right on the process, not lucky on any one hand. This also exposes a hidden bias in agency work: you remember the big deal that closed, not the five that didn't — so your intuitive probability estimates are systematically too high. Making EV explicit forces honesty on that.
+
+**Today's exercise:** Take the last three proposals you've sent or are currently chasing. Write down: (1) deal size, (2) your honest close probability, (3) the EV. If the smallest deal has the highest EV, that's where you spend your follow-up energy this week. If your gut allocation and the EV ranking are miles apart, that gap is usually a bias worth naming.

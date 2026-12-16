@@ -15586,3 +15586,67 @@ Mostly enjoying it is enough. It's not supposed to be all enjoying it.
 **Key insight:** EV is a long-run tool. Any single outcome can be a fluke — a bad EV decision occasionally wins, a good one occasionally loses, and undisciplined people swap strategy based on which happened last. The goal is to be right on the process, not lucky on any one hand. This also exposes a hidden bias in agency work: you remember the big deal that closed, not the five that didn't — so your intuitive probability estimates are systematically too high. Making EV explicit forces honesty on that.
 
 **Today's exercise:** Take the last three proposals you've sent or are currently chasing. Write down: (1) deal size, (2) your honest close probability, (3) the EV. If the smallest deal has the highest EV, that's where you spend your follow-up energy this week. If your gut allocation and the EV ranking are miles apart, that gap is usually a bias worth naming.
+---
+
+## 2026-12-16
+
+### 1. The Funny One
+> "I'm pretty sure we're the first company to have figured out how to make winning a Golden Globe pay off in increased sales of power tools and baby wipes!" — Amazon Letters to Shareholders, 2014
+
+Deploy this whenever a client insists brand investment can't be tracked to revenue — pure deadpan, then let the silence do the work.
+
+### 2. Business Insight
+**Shaan Puri:** Hire the rep who was selling for the tier-three company — ugly deck, unrecognised brand, product that wasn't the market darling — and was still hitting quota. That person knows how to sell. The rep who crushed it at Salesforce in 2021 might just know how to take orders.
+
+**Kiln application:** When The Kiln makes its first sales hire, ignore the logos. Look for whoever sold the hard thing. If they can close when the wind is in their face, they'll close for you. If they only know how to surf tailwinds, they'll blame the market the second it gets sticky — and then you've got a very expensive excuse machine on the payroll.
+
+### 3. Deep Line
+> "The hallmark of originality is rejecting the default and exploring whether a better option exists." — Originals
+
+Originality isn't a personality type. It's a single moment — the pause before you accept how things are done and ask whether that's actually the best answer or just the most convenient one.
+
+### 4. Thought Principle: Reality Is the Moat
+Content is either entertainment (designed to be consumed) or education (designed to change behaviour). The higher the risk of acting on your advice, the more credibility the audience demands before they'll move. When you don't have proof of outcome yet, substitute proof of effort — documented process, methodology, reps on the board.
+
+**Kiln application:** At €20k/month, The Kiln is operating at the high-stakes end of that spectrum. Clients aren't consuming content; they're betting their go-to-market on you. Every published case study, shared framework, and documented process is building the moat. Proof of effort buys the runway to accumulate proof of outcome. Film the cooking, not just the meal.
+
+### 5. New Words & Terms
+**Ready baked** — a solution that arrives pre-assembled, nothing left to build. Shaan Puri uses it for ideas where the market, the timing, and the distribution are already aligned — a DoorDash delivery on your doorstep, not a recipe you still need to cook. Usage: "The ICP here was ready baked — three years of sales motion already run, we just needed to systematise what was already working."
+
+**The pregame lock-in** — the ritual moment before an event that a brand can own to create identity association. The walk-in music, the locker room routine, the pre-match meal. Shaan Puri flags it as chronically underexploited brand real estate — nobody has claimed most of them. Usage: "Nobody owns the pregame lock-in for founders before a board meeting. That's a newsletter, a checklist, or a playlist waiting to exist."
+
+**Acceptable Use Policy (AUP)** — the NSFNET rule that banned commercial activity on the early internet. Marc Andreessen (via Founders/Senra) uses it to show how close the entire commercial web came to never existing. One policy could have made the internet permanently academic. Usage: "The AUP is the original cautionary tale about regulatory defaults: whoever writes the first rule shapes what becomes thinkable."
+
+### 6. Contrarian Take
+> "The other way of looking at it is we just know a lot more now and the great mystery is why those numbers aren't all zero... now we know so much about how these things operate and they're not that impressive." — Marc Andreessen (Lex Fridman)
+
+The collapse of institutional trust isn't a crisis — it's information arriving at scale. The mystery isn't that people trust legacy media and established agencies less; it's that anyone still does given what's visible. For The Kiln: a sceptical client isn't cynical — they're updated. Treat the scepticism as signal, not as an objection to charm your way past.
+
+### 7. Analogy
+Water has no fixed shape, so it has no attack surface. Try to attack water and it moves. Build a wall and suddenly there are angles, joints, weak points — places to lever against. That's Law 48 from The 48 Laws of Power. The practical version for GTM positioning: the moment you publicly commit to being "the LinkedIn ads agency" or "the B2B SaaS GTM shop," you have handed every competitor a detailed map of your perimeter. Every niche is also a wall.
+
+For The Kiln: be specific in private — know the exact ICP, the use case, the sweet spot — but stay formless in public long enough to close the client first. The shape you take should be a response to what the market is actually pulling for, not a posture you struck in a moment of confidence and then felt too proud to revise.
+
+### 8. Story
+Shaan Puri in 2013-2014, working on messaging apps and photo-sharing apps, genuinely excited, genuinely believing he was building something new. He wasn't. All the social apps that mattered were built between 2004 and 2012. Instagram, Snapchat, WhatsApp — done. He was ten years late and had no idea because the category still felt exciting from the inside. "What if I made a place where you could post photos?" Yeah, it's called Snapchat.
+
+The lesson isn't "check the timing," though you should. It's that the inside of your head is a terrible map of where the market is. Excitement isn't evidence of opportunity. The right question is never "is this a good idea" — it's "what has changed in the last eighteen months that makes a new answer possible here?" If nothing has changed, the answer already exists. You're just not aware of it yet.
+
+### 9. Rule of Thumb
+**The world is malleable — know what you want, go for it with maximum energy, and it reconfigures around you faster than you'd expect.** — Marc Andreessen
+
+This isn't optimism. It's a description of how inert most people are. The bar for "maximum energy" is lower than it sounds because almost nobody actually does it. The world reconfigures because there is very little competition at that level of commitment.
+
+### 10. Stoic Closer
+> "Money talks, hype walks — when you're hitting your numbers, everyone thinks you're a genius... When you're not hitting your numbers, everyone thinks you're a moron." — pmarca
+
+The number is the argument. Everything else is just waiting for the number.
+
+### 11. Daily Math: Bayes' Theorem
+**Concept:** Bayes' Theorem is about updating beliefs correctly when new information arrives. You start with a prior — your initial probability estimate. New evidence comes in. Bayes tells you exactly how much to revise. The formula: P(A given B) = P(B given A) × P(A) / P(B). In plain language: how likely your belief was true given the new evidence equals how likely the evidence was *if* your belief was true, times your original probability, divided by how likely the evidence was overall. It sounds like algebra homework. It is actually just disciplined opinion-updating.
+
+**Business example at The Kiln:** Your historical close rate on a certain size of prospect is 25% — that's your prior. Then a prospect attends your webinar, replies to two emails unprompted, and books a demo. Each of those is new evidence. The question isn't "do I think they'll close" — it's "among prospects who have done all three of those things, what's the historical close rate?" If that rate is 55%, your updated probability should be meaningfully above 25%. Most salespeople go on gut. Bayes says: track the conditional probabilities, do the arithmetic, stop guessing.
+
+**Key insight:** The most common Bayes error is ignoring the base rate — the prior. A prospect says one enthusiastic sentence on a call and suddenly you're at 80% confident. But if only 20% of enthusiastic calls historically convert, that enthusiasm is noise, not signal. Bayes forces the prior back into every calculation. It's the antidote to the story you're telling yourself in the moment.
+
+**Today's exercise:** Pick a live deal. Write down your gut close probability. Then list the last three signals from that prospect — email replied, meeting booked, additional stakeholder introduced, whatever. For each signal, estimate: out of ten deals where I got this signal, how many closed? Compare that signal-adjusted number to your gut number. If they're far apart, the gap is the bias. Start a simple signal log this week so you can build actual base rates instead of estimating them forever.

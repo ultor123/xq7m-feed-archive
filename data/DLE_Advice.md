@@ -15650,3 +15650,69 @@ The number is the argument. Everything else is just waiting for the number.
 **Key insight:** The most common Bayes error is ignoring the base rate — the prior. A prospect says one enthusiastic sentence on a call and suddenly you're at 80% confident. But if only 20% of enthusiastic calls historically convert, that enthusiasm is noise, not signal. Bayes forces the prior back into every calculation. It's the antidote to the story you're telling yourself in the moment.
 
 **Today's exercise:** Pick a live deal. Write down your gut close probability. Then list the last three signals from that prospect — email replied, meeting booked, additional stakeholder introduced, whatever. For each signal, estimate: out of ten deals where I got this signal, how many closed? Compare that signal-adjusted number to your gut number. If they're far apart, the gap is the bias. Start a simple signal log this week so you can build actual base rates instead of estimating them forever.
+---
+
+Let me check the recent episodes to confirm the math curriculum position before writing.
+
+## 2026-12-16
+
+### 1. The Funny One
+> Amazon's Mayday live tech-support button received 35 marriage proposals, 475 requests to talk to TV personality Amy, and 109 requests for help ordering pizza — "By a slim margin, Pizza Hut wins customer preference over Domino's." (2013) — Amazon Letters to Shareholders
+
+Deploy this any time someone tells you they know exactly how their customers will use a product. They don't. Nobody does.
+
+### 2. Business Insight
+**Sam Parr (MFM):** "You can work in an Apple store and you are an order taker. Go down the hall to the people at the Microsoft store who have to sell a slate two doors down from a MacBook Air. Those people know how to sell."
+
+The Apple Store rep has never been tested. Desire walks in wearing its own jacket — the rep just processes it. The Microsoft rep has to conjure desire from nothing, in front of a better product, while the customer is physically leaning toward the door. That's selling. For The Kiln: if your first several clients came through warm intros or inbound referrals, you are still in the Apple Store. The test is whether you can sell GTM infrastructure to someone who wasn't already looking for it, wouldn't have Googled you, and needs to be convinced the problem exists. Drayton Bird's corollary applies: the internet is just accelerated direct marketing, same principles, faster feedback. The Microsoft rep who learned to work cold traffic in 2003 is still right — just right at four times the speed.
+
+### 3. Deep Line
+> "In an age of abundance, pursuing pleasure for its own sake creates addiction." — Naval (2019-10-13)
+
+The abundance isn't the problem. The absence of anything you want more than the hit is. When the hit is the ceiling, it eventually becomes the floor.
+
+### 4. Thought Principle: Van Westendorp Price-Sensitivity Analysis
+Four questions, one chart: At what price is this too expensive to even consider? Too cheap to be credible? At the outer edge of consideration? A genuine bargain? Plot them. Where the lines cross is your pricing sweet spot — not what you feel comfortable charging, not what a competitor charges, what a specific customer segment can hold in their head without flinching. The key word is *segment*: run the same four questions on a Series A startup and on a mid-market head of revenue and you'll get two different charts.
+
+For The Kiln: the "too cheap to be credible" line is the one most agencies ignore and get burned by. If you price below it, you don't win on value — you just trigger the question "what's wrong with them?"
+
+### 5. New Words & Terms
+**Mafia-like business practices** — the behind-the-scenes reality of how retail shelf placement actually works: not merit, not consumer preference, but money, relationships, and leverage. Usage: "The enterprise inbound looks clean from the outside, but getting into that account cold is going to take some mafia-like business practices — who knows someone in the buying committee?"
+
+**Ground floor truth** — what you actually get from going to the frontline instead of reading a strategy deck. Mystery shopping, riding with a rep, calling your own support line pretending to be a customer. Usage: "The deck says NPS is 47, but the ground floor truth is that half those renewals were signed under duress by people who've since left the company."
+
+**AI not-kill-everyone-ism** — Marc Andreessen's name for the AI X-risk crowd's rebrand from "AI safety" to "AI alignment," noting: "which I have to admit is a catchy term." Usage: when someone brings AI existential risk into a GTM strategy meeting and you need to name the genre without getting trapped inside it.
+
+### 6. Contrarian Take
+> "Search was always a hack. The 10 blue links was always a hack... if the Google guys had had LLMs upfront, would they ever have done the 10 blue links? The answer's pretty clearly no." — Marc Andreessen (Lex Fridman)
+
+Google built the best possible version of a workaround and called it the product. The reframe: a lot of marketing "best practices" are just constraints, optimized. When the constraint disappears, the practice should go with it. If your outbound motion was architected for a world without LLMs, you're not running a strategy — you're running a legacy system.
+
+### 7. Analogy
+Good to Great's egg-to-chicken: the business press describes overnight transformations. The founder rings a bell and the world pivots. But from inside the egg, cracking the shell was just one more increment after hundreds of invisible days of incubation nobody was watching. The outside world only noticed when something broke through — and immediately called it a moment, because they weren't there for the accumulation.
+
+For The Kiln: the day you hit 100k MRR will look like a breakthrough from the outside. From inside it'll feel like a Tuesday that followed a Monday that followed a Sunday. Build toward the accumulation, not the moment. The moment is a byproduct.
+
+### 8. Story
+Shaan Puri runs a basketball camp. The invite list has founders of Airbnb, Reddit, MrBeast — that tier. He invites John from TBPN. At the time, TBPN was replying to tweets in nice suits. That's the whole operation. John says no. His reason: "I've got momentum. I can't lose forty-eight hours."
+
+Remarkable call. Most people reach for the camp because the camp feels certain and the thing they're building doesn't yet. That's exactly the wrong logic and the wrong time to go. John read the rarity of his own momentum correctly and treated forty-eight hours as the resource it actually was. The lesson isn't always decline. It's: know the difference between walking away from something that isn't working and walking away from something that is. If it's working, the camp is a tax on the compounding. If it's not working, the camp is just a more socially acceptable place to be stuck.
+
+### 9. Rule of Thumb
+**"I have come to use the word impossible with great caution."** — Jeff Bezos (via Wernher von Braun)
+
+Before you say impossible, check whether you mean "this would require more effort than I currently want to spend." Usually you do.
+
+### 10. Stoic Closer
+> "You can't control fortune. You can build infrastructure before the flood." — Machiavelli (Fortune-as-river)
+
+The ditch you dig in dry season is the only flood insurance that actually pays out.
+
+### 11. Daily Math: Law of Large Numbers
+**Concept:** The Law of Large Numbers says that as your sample size grows, your observed average converges on the true average. Flip a coin ten times and you might get seven heads — that's not evidence the coin is biased, it's evidence that ten is a small number. Flip it ten thousand times and you'll land very close to 50%. The law doesn't say any single trial is predictable. It says the aggregate is. The dangerous corollary: small samples are lying to you, and they're doing it convincingly.
+
+**Business example at The Kiln:** You run a cold outreach sequence. First hundred sends, 4% reply rate. Someone says cold email is dead. That's not data — that's ten-coin-flip thinking. Run it to a thousand sends across five different ICP segments. Some segments hit 11%. Some hit 1%. Now you have something real: not a vague average, but a distribution with actual signal in it. The Law of Large Numbers isn't just "do more outreach." It's "don't conclude anything from small samples" — which is most of what agencies do wrong when they "test" a channel for three weeks and declare a verdict.
+
+**Key insight:** The dangerous moment is a hot streak. Three warm inbounds in one week and suddenly you're convinced the LinkedIn machine is working. It might just be variance. Three dead weeks and you're ready to burn the whole sequence — might also be variance. The law forces patience: let the sample breathe before you touch the system. Most premature optimization is just someone responding to noise with the confidence of signal.
+
+**Today's exercise:** Pick any outreach or content activity running for at least ninety days. Count total inputs — emails sent, posts published, calls made. Count total outputs — replies, meetings booked, conversions. Calculate the rate. Now ask honestly: is this a large enough sample to trust? Fewer than two hundred outreach touches or forty published posts and the answer is probably no. Write down the minimum sample size you'd need before you'd feel genuinely confident cutting this channel or doubling into it. Set that number. Don't decide before you hit it.
